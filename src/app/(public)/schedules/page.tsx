@@ -1,6 +1,8 @@
 ﻿import Link from "next/link";
 import { InnerPage } from "@/components/public/InnerPage";
 import { ScheduleImageGrid } from "@/components/public/ContentImage";
+import { GameDayGrid } from "@/components/public/GameDayGrid";
+import { GAME_DAY_POSTERS, groupGameDayByDate } from "@/lib/game-day";
 import { getSchools } from "@/lib/services/league";
 import { getCms } from "@/lib/cms/content";
 import { schoolMedia } from "@/lib/cms/school-media";
@@ -46,6 +48,23 @@ export default async function SchedulesPage() {
               ))}
             </div>
           ) : null}
+        </section>
+
+        <section>
+          <h2 className="font-display text-xl uppercase text-ice-white sm:text-2xl">Game Day</h2>
+          <p className="mt-2 max-w-3xl text-sm text-cool-grey sm:text-base">
+            Game times for the weekend at P-O Middle School.
+          </p>
+          {groupGameDayByDate(GAME_DAY_POSTERS).map((group) => (
+            <div key={group.date} className="mt-8">
+              <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-electric-blue sm:text-sm">
+                {group.date}
+              </h3>
+              <div className="mt-4">
+                <GameDayGrid games={group.games} />
+              </div>
+            </div>
+          ))}
         </section>
 
         <section>

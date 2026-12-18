@@ -4,6 +4,8 @@ import {
   PLAYER_OF_GAME_PROCESS_HTML,
   TESTIMONIALS_BLURB,
 } from "@/lib/league-copy";
+import { GameDayGrid } from "@/components/public/GameDayGrid";
+import { gameDayForSchool } from "@/lib/game-day";
 import { gameLinksForSchool } from "@/lib/game-links";
 import { TeamFormLinks } from "@/components/public/TeamFormLinks";
 import { getCms } from "@/lib/cms/content";
@@ -149,6 +151,15 @@ export async function SchoolTeamSections({
           })}
         </ul>
       </section>
+
+      {gameDayForSchool(slug).length > 0 ? (
+        <section>
+          <h2 className="font-display text-xl uppercase text-ice-white">Game Day</h2>
+          <div className="mt-4">
+            <GameDayGrid games={gameDayForSchool(slug)} />
+          </div>
+        </section>
+      ) : null}
 
       <section>
         <h2 className="font-display text-xl uppercase text-ice-white">Player of the Game</h2>

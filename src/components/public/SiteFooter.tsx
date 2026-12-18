@@ -104,6 +104,15 @@ export function SiteFooter({
             <p className="mt-3 text-sm leading-relaxed text-cool-grey">
               {blurb}
             </p>
+            <p className="mt-3 text-sm text-cool-grey">
+              The Select Team League{" "}
+              <a
+                href="http://www.POselectleague.com"
+                className="text-electric-blue hover:underline"
+              >
+                www.POselectleague.com
+              </a>
+            </p>
             {tags.length > 0 && (
               <ul className="mt-4 flex flex-wrap gap-2">
                 {tags.map((tag) => (
