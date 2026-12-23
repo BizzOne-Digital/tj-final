@@ -6,7 +6,7 @@ import {
 } from "@/lib/league-copy";
 import { GameDayGrid } from "@/components/public/GameDayGrid";
 import { gameDayForSchool } from "@/lib/game-day";
-import { gameLinksForSchool } from "@/lib/game-links";
+import { extraGameWeeks, gameLinksForSchool } from "@/lib/game-links";
 import { TeamFormLinks } from "@/components/public/TeamFormLinks";
 import { getCms } from "@/lib/cms/content";
 import { schoolMedia } from "@/lib/cms/school-media";
@@ -119,7 +119,7 @@ export async function SchoolTeamSections({
           Use the weekly forms above when your coach opens them for each league day.
         </p>
         <ul className="mt-4 grid gap-2 sm:grid-cols-2">
-          {WEEKLY_PLACEHOLDERS.map((w) => {
+          {[...WEEKLY_PLACEHOLDERS, ...extraGameWeeks(slug, WEEKLY_PLACEHOLDERS)].map((w) => {
             const games = gameLinksForSchool(slug, w);
             return (
               <li
