@@ -16,9 +16,15 @@ const PO_WEEK3: GameLink = {
   url: "https://youtu.be/kekvFVqTkfY",
 };
 const PO3_VS_MO_VALLEY: GameLink = {
-  week: "Game Day 12-20-26",
+  week: "Week #3",
   title: "P-O 3rd Grade vs Mo Valley",
   url: "https://youtu.be/G3uBR4vNv2g",
+  date: "12-20-26",
+};
+const MO_VALLEY_3RD_VS_4TH: GameLink = {
+  week: "Week #3",
+  title: "Mo Valley 3rd Grade vs Mo Valley 4th Grade",
+  url: "https://youtu.be/suX3nzT-0e0",
   date: "12-20-26",
 };
 const CLEARFIELD_VS_PUNXY: GameLink = {
@@ -58,7 +64,7 @@ export const GAME_LINKS_BY_SCHOOL: Record<string, GameLink[]> = {
   "west-branch": [WEST_BRANCH_VS_BELLWOOD, WEST_BRANCH_VS_MO_VALLEY],
   "bellwood-antis": [WEST_BRANCH_VS_BELLWOOD, TYRONE_VS_BELLWOOD],
   tyrone: [TYRONE_VS_BELLWOOD, TYRONE_VS_MO_VALLEY],
-  "moshannon-valley": [TYRONE_VS_MO_VALLEY, WEST_BRANCH_VS_MO_VALLEY, PO3_VS_MO_VALLEY],
+  "moshannon-valley": [TYRONE_VS_MO_VALLEY, WEST_BRANCH_VS_MO_VALLEY, PO3_VS_MO_VALLEY, MO_VALLEY_3RD_VS_4TH],
 };
 
 /** Labels of games that are not in the standard Week #1-#5 list (shown as extra cards). */
