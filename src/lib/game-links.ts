@@ -27,6 +27,12 @@ const MO_VALLEY_3RD_VS_4TH: GameLink = {
   url: "https://youtu.be/suX3nzT-0e0",
   date: "12-20-26",
 };
+const PO3_VS_MO_VALLEY_4TH: GameLink = {
+  week: "Week #3",
+  title: "P-O 3rd Grade vs Mo Valley 4th Grade",
+  url: "https://youtu.be/-ZnwUPzN7VQ",
+  date: "12-20-26",
+};
 const CLEARFIELD_VS_PUNXY: GameLink = {
   week: "Week #1",
   title: "Clearfield 6th vs Punxsutawney (Game 9 AM)",
@@ -58,13 +64,13 @@ const WEST_BRANCH_VS_MO_VALLEY: GameLink = {
 
 /** Game replay links shown on each school's team page, keyed by school slug. */
 export const GAME_LINKS_BY_SCHOOL: Record<string, GameLink[]> = {
-  "philipsburg-osceola": [PO_VS_PO, PO_WEEK3, PO3_VS_MO_VALLEY],
+  "philipsburg-osceola": [PO_VS_PO, PO_WEEK3, PO3_VS_MO_VALLEY, PO3_VS_MO_VALLEY_4TH],
   clearfield: [CLEARFIELD_VS_PUNXY],
   punxsutawney: [CLEARFIELD_VS_PUNXY],
   "west-branch": [WEST_BRANCH_VS_BELLWOOD, WEST_BRANCH_VS_MO_VALLEY],
   "bellwood-antis": [WEST_BRANCH_VS_BELLWOOD, TYRONE_VS_BELLWOOD],
   tyrone: [TYRONE_VS_BELLWOOD, TYRONE_VS_MO_VALLEY],
-  "moshannon-valley": [TYRONE_VS_MO_VALLEY, WEST_BRANCH_VS_MO_VALLEY, PO3_VS_MO_VALLEY, MO_VALLEY_3RD_VS_4TH],
+  "moshannon-valley": [TYRONE_VS_MO_VALLEY, WEST_BRANCH_VS_MO_VALLEY, PO3_VS_MO_VALLEY, MO_VALLEY_3RD_VS_4TH, PO3_VS_MO_VALLEY_4TH],
 };
 
 /** Labels of games that are not in the standard Week #1-#5 list (shown as extra cards). */
