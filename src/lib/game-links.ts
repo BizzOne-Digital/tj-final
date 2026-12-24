@@ -75,6 +75,12 @@ const BELLWOOD_VS_PUNXY_6TH: GameLink = {
   url: "https://youtu.be/eDmFpzkDNOA",
   date: "12-19-26",
 };
+const PO5_VS_WEST_BRANCH: GameLink = {
+  week: "Week #3",
+  title: "P-O 5th Grade vs West Branch",
+  url: "https://youtu.be/OzaAVKbe-OY",
+  date: "12-19-26",
+};
 const CLEARFIELD_VS_PUNXY: GameLink = {
   week: "Week #1",
   title: "Clearfield 6th vs Punxsutawney (Game 9 AM)",
@@ -106,11 +112,11 @@ const WEST_BRANCH_VS_MO_VALLEY: GameLink = {
 
 /** Game replay links shown on each school's team page, keyed by school slug. */
 export const GAME_LINKS_BY_SCHOOL: Record<string, GameLink[]> = {
-  "philipsburg-osceola": [PO_VS_PO, PO_WEEK3, PO3_VS_MO_VALLEY, PO3_VS_MO_VALLEY_4TH],
+  "philipsburg-osceola": [PO_VS_PO, PO_WEEK3, PO3_VS_MO_VALLEY, PO3_VS_MO_VALLEY_4TH, PO5_VS_WEST_BRANCH],
   clearfield: [CLEARFIELD_VS_PUNXY, WEST_BRANCH_VS_CLEARFIELD_4TH, CLEARFIELD_VS_MIFFLIN_PURPLE, CLEARFIELD_VS_TYRONE_6TH],
   "mifflin-county": [CLEARFIELD_VS_MIFFLIN_PURPLE, WEST_BRANCH_4TH_VS_MIFFLIN, BELLWOOD_4TH_VS_MIFFLIN, MIFFLIN_VS_PUNXY_4TH],
   punxsutawney: [CLEARFIELD_VS_PUNXY, MIFFLIN_VS_PUNXY_4TH, BELLWOOD_VS_PUNXY_6TH],
-  "west-branch": [WEST_BRANCH_VS_BELLWOOD, WEST_BRANCH_VS_MO_VALLEY, WEST_BRANCH_VS_CLEARFIELD_4TH, WEST_BRANCH_4TH_VS_MIFFLIN],
+  "west-branch": [WEST_BRANCH_VS_BELLWOOD, WEST_BRANCH_VS_MO_VALLEY, WEST_BRANCH_VS_CLEARFIELD_4TH, WEST_BRANCH_4TH_VS_MIFFLIN, PO5_VS_WEST_BRANCH],
   "bellwood-antis": [WEST_BRANCH_VS_BELLWOOD, TYRONE_VS_BELLWOOD, BELLWOOD_4TH_VS_MIFFLIN, BELLWOOD_VS_PUNXY_6TH],
   tyrone: [TYRONE_VS_BELLWOOD, TYRONE_VS_MO_VALLEY, CLEARFIELD_VS_TYRONE_6TH],
   "moshannon-valley": [TYRONE_VS_MO_VALLEY, WEST_BRANCH_VS_MO_VALLEY, PO3_VS_MO_VALLEY, MO_VALLEY_3RD_VS_4TH, PO3_VS_MO_VALLEY_4TH],
